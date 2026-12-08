@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.4.7",
   "sources": [
     {
       "id": "SRC-2026-JCHR-001",
@@ -11,7 +11,15 @@
       "source_url": "https://committees.parliament.uk/work/9220/human-rights-and-the-regulation-of-ai/publications/",
       "status": "active",
       "independence_family": "UK-JCHR-HUMAN-RIGHTS-AI-2026",
-      "topics": ["AI regulation", "human rights", "human oversight", "automated decision-making", "transparency", "liability", "high-risk AI"],
+      "topics": [
+        "AI regulation",
+        "human rights",
+        "human oversight",
+        "automated decision-making",
+        "transparency",
+        "liability",
+        "high-risk AI"
+      ],
       "source_note": "Primary parliamentary policy source. Recommendations are not enacted law. VALO links to the original publisher and does not republish the report."
     },
     {
@@ -23,8 +31,1490 @@
       "jurisdiction": "International / European Union focus",
       "status": "active",
       "independence_family": "IMF-WP-26-212-CCP-NDL-2026",
-      "topics": ["central counterparties", "non-default losses", "reverse repo", "counterparty credit risk", "collateral haircuts", "liquidity risk", "recovery and resolution", "systemic risk"],
+      "topics": [
+        "central counterparties",
+        "non-default losses",
+        "reverse repo",
+        "counterparty credit risk",
+        "collateral haircuts",
+        "liquidity risk",
+        "recovery and resolution",
+        "systemic risk"
+      ],
       "source_note": "Primary research source supplied as the published IMF working paper. IMF Working Papers represent research in progress and do not necessarily represent IMF institutional views. VALO records source-supported findings separately from VALO inference and does not republish the full third-party paper."
+    },
+    {
+      "id": "SRC-2026-OECD-001",
+      "title": "Agentic AI in organisations: Early insights from practitioner interviews",
+      "publisher": "OECD",
+      "publication_date": "2026-09-16",
+      "document_type": "OECD Artificial Intelligence Paper No. 65",
+      "jurisdiction": "International",
+      "source_url": "https://www.oecd.org/en/publications/agentic-ai-in-organisations_1257a26f-en.html",
+      "status": "active",
+      "independence_family": "OECD-AI-PAPER-65-2026",
+      "topics": [
+        "agentic AI",
+        "organisations",
+        "deployment",
+        "governance",
+        "practitioner evidence",
+        "AI and work"
+      ],
+      "source_note": "Primary OECD working paper based on practitioner interviews across organisations, regions and sectors. Added as a source record for later evidence extraction and claim analysis."
+    },
+    {
+      "id": "SRC-2026-EU-AIACT-001",
+      "title": "How are AI agents addressed within the AI Act?",
+      "publisher": "European Commission AI Act Service Desk",
+      "publication_date": "2026",
+      "document_type": "official AI Act FAQ / implementation guidance",
+      "jurisdiction": "European Union",
+      "source_url": "https://ai-act-service-desk.ec.europa.eu/en/faq",
+      "status": "active",
+      "independence_family": "EU-AI-ACT-SERVICE-DESK-AGENTS-2026",
+      "topics": [
+        "AI Act",
+        "AI agents",
+        "GPAI",
+        "high-risk AI",
+        "transparency",
+        "enforcement"
+      ],
+      "source_note": "Official European Commission Service Desk FAQ. Treat as implementation guidance and Commission interpretation, not as a separate legal category or replacement for the AI Act text."
+    },
+    {
+      "id": "SRC-2026-NIST-001",
+      "title": "Summary Analysis of Responses to the Request for Information Regarding Security Considerations for AI Agents",
+      "publisher": "National Institute of Standards and Technology",
+      "publication_date": "2026-05-18",
+      "document_type": "NIST Trustworthy and Responsible AI report 800-5",
+      "jurisdiction": "United States",
+      "source_url": "https://www.nist.gov/publications/summary-analysis-responses-request-information-regarding-security-considerations-ai",
+      "status": "active",
+      "independence_family": "NIST-TRAI-800-5-AGENT-SECURITY-2026",
+      "topics": [
+        "AI agents",
+        "security",
+        "cybersecurity",
+        "standards",
+        "secure adoption",
+        "risk"
+      ],
+      "source_note": "Primary NIST synthesis of responses to a public RFI on AI-agent security. Added for later evidence extraction and comparison with technical security sources."
+    },
+    {
+      "id": "SRC-2026-NIST-002",
+      "title": "The TEVV-Athlon Framework for Evaluating AI Systems",
+      "publisher": "National Institute of Standards and Technology",
+      "publication_date": "2026-08-07",
+      "document_type": "NIST AI 200-2 initial public draft",
+      "jurisdiction": "United States",
+      "source_url": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
+      "status": "active",
+      "independence_family": "NIST-AI-200-2-TEVV-ATHLON-2026",
+      "topics": [
+        "AI evaluation",
+        "TEVV",
+        "verification",
+        "validation",
+        "agentic systems",
+        "measurement"
+      ],
+      "source_note": "Initial public draft of NIST AI 200-2. Public comment period closes 2026-10-06. Added as a source record for subsequent evidence extraction and analysis."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2610.01508",
+      "title": "OverAct: Measuring and Mitigating Proactive Over-Authorization in LLM Tool-Calling Agents",
+      "publisher": "arXiv",
+      "publication_date": "2026-10-01",
+      "document_type": "preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2610.01508",
+      "status": "active",
+      "independence_family": "ARXIV-2610.01508",
+      "topics": [
+        "agentic AI",
+        "tool calling",
+        "authorization scope",
+        "privacy",
+        "over-authorization",
+        "inference-time controls"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-05T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary repository record for a preprint. Added as a source/evidence candidate only; findings have not been promoted to VALO claims or analysis."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2610.01415",
+      "title": "Beyond Memory: Harnessing Long-Horizon Agents with Explicit Belief States",
+      "publisher": "arXiv",
+      "publication_date": "2026-10-01",
+      "document_type": "preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2610.01415",
+      "status": "active",
+      "independence_family": "ARXIV-2610.01415",
+      "topics": [
+        "long-horizon agents",
+        "explicit belief state",
+        "world state",
+        "unresolved requirements",
+        "consistency validation",
+        "recovery"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-05T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary repository record for a preprint. Added as a source/evidence candidate only; findings have not been promoted to VALO claims or analysis."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2610.00972",
+      "title": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+      "publisher": "arXiv",
+      "publication_date": "2026-10-01",
+      "document_type": "preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2610.00972",
+      "status": "active",
+      "independence_family": "ARXIV-2610.00972",
+      "topics": [
+        "agentic verification",
+        "long-horizon tasks",
+        "evidence tools",
+        "disagreement resolution",
+        "consensus challenge",
+        "bounded repair"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-05T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary repository record for a preprint. Added as a source/evidence candidate only; findings have not been promoted to VALO claims or analysis."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2610.01138",
+      "title": "Auditing Action Settlement in LLM Agent Environments: Order, Progress, and Replay",
+      "publisher": "arXiv",
+      "publication_date": "2026-10-01",
+      "document_type": "preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2610.01138",
+      "status": "active",
+      "independence_family": "ARXIV-2610.01138",
+      "topics": [
+        "multi-agent execution",
+        "action settlement",
+        "arbitration",
+        "order invariance",
+        "replay consistency",
+        "execution semantics"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-05T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary repository record for a preprint. Added as a source/evidence candidate only; findings have not been promoted to VALO claims or analysis."
+    },
+    {
+      "id": "SRC-2026-UK-DSIT-001",
+      "title": "Thematic review and gap analysis on AI security",
+      "publisher": "UK Department for Science, Innovation and Technology / Lancaster University",
+      "publication_date": "2026-07-10",
+      "document_type": "commissioned research report",
+      "jurisdiction": "United Kingdom",
+      "source_url": "https://www.gov.uk/government/publications/thematic-review-and-gap-analysis-on-ai-security/thematic-review-and-gap-analysis-on-ai-security",
+      "status": "active",
+      "independence_family": "UK-DSIT-LANCASTER-AI-SECURITY-2026",
+      "topics": [
+        "AI security",
+        "agentic AI",
+        "security research",
+        "gap analysis",
+        "tool security",
+        "inter-agent communication",
+        "provenance"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-05T04:00:00Z",
+        "original_publisher": "UK Department for Science, Innovation and Technology"
+      },
+      "source_note": "Primary government publication of independently commissioned research. Added as a source/evidence candidate only; report findings are not UK policy and have not been promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-EU-REG-1744",
+      "title": "Regulation (EU) 2026/1744 — Digital Omnibus on AI",
+      "publisher": "Official Journal of the European Union / EUR-Lex",
+      "publication_date": "2026-07-24",
+      "document_type": "EU regulation",
+      "jurisdiction": "European Union / EEA relevance",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "status": "active",
+      "independence_family": "EU-REG-2026-1744",
+      "topics": [
+        "EU AI Act",
+        "Digital Omnibus",
+        "AI regulation",
+        "implementation",
+        "high-risk AI",
+        "product safety",
+        "civil aviation"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-05T04:00:00Z",
+        "original_publisher": "EUR-Lex"
+      },
+      "source_note": "Official legal text. Added as a primary source record; downstream legal interpretation and VALO inference remain separate."
+    },
+    {
+      "id": "SRC-2026-GITHUB-MANDATE-001",
+      "title": "Mandate — task-scoped authority for AI agents",
+      "publisher": "pkravella / GitHub",
+      "publication_date": "2026-10-04",
+      "document_type": "open-source reference implementation",
+      "jurisdiction": "International",
+      "source_url": "https://github.com/pkravella/mandate",
+      "status": "active",
+      "independence_family": "GITHUB-PKRAVELLA-MANDATE",
+      "topics": [
+        "AI agents",
+        "task-scoped authority",
+        "least privilege",
+        "deterministic validation",
+        "GitHub App",
+        "MCP proxy",
+        "execution controls"
+      ],
+      "provenance": {
+        "discovered_via": "GitHub Capability Scout",
+        "retrieved_at": "2026-10-05T04:00:00Z",
+        "original_publisher": "GitHub repository"
+      },
+      "source_note": "Primary technical implementation and self-reported test evidence. Added as a source/evidence candidate only; implementation claims and reported test results have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2610.02206",
+      "title": "KaliBench: A Fine-Grained Benchmark for Cybersecurity Tool Use on Kali Linux with Runtime-Free Verifiable Rewards",
+      "publisher": "arXiv",
+      "publication_date": "2026-10-01",
+      "document_type": "preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2610.02206",
+      "status": "active",
+      "independence_family": "ARXIV-2610.02206",
+      "topics": [
+        "AI agents",
+        "cybersecurity tool use",
+        "verifiable rewards",
+        "benchmarking",
+        "deterministic evaluation",
+        "command execution"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-06T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary repository record for a preprint accepted at NeurIPS 2026 Evaluations and Datasets Track. Added as a source/evidence candidate only; benchmark results have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2605.05440",
+      "title": "Authorization Propagation in Multi-Agent AI Systems: Identity Governance as Infrastructure",
+      "publisher": "arXiv",
+      "publication_date": "2026-05-06",
+      "document_type": "preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2605.05440",
+      "status": "active",
+      "independence_family": "ARXIV-2605.05440",
+      "topics": [
+        "multi-agent systems",
+        "authorization propagation",
+        "delegation",
+        "temporal validity",
+        "identity governance",
+        "workflow security"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-06T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary repository record for a preprint. Added as a source/evidence candidate only; formal claims and preliminary implementation evidence have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2609.08472",
+      "title": "Beyond Agent Harnesses: Cross-Substrate Authority for Multi-Agent Systems",
+      "publisher": "arXiv",
+      "publication_date": "2026-09-08",
+      "document_type": "preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2609.08472",
+      "status": "active",
+      "independence_family": "ARXIV-2609.08472",
+      "topics": [
+        "multi-agent systems",
+        "cross-substrate authority",
+        "execution-time authorization",
+        "Git lineage",
+        "deterministic replay",
+        "mutation boundary"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-06T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary repository record for a preprint. Added as a source/evidence candidate only; reported experiments have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-GITHUB-SANCTION-001",
+      "title": "Sanction — independent authorization plane for AI agents",
+      "publisher": "ericlovold / GitHub",
+      "publication_date": "2026-10-05",
+      "document_type": "open-source implementation",
+      "jurisdiction": "International",
+      "source_url": "https://github.com/ericlovold/sanction",
+      "status": "active",
+      "independence_family": "GITHUB-ERICLOVOLD-SANCTION",
+      "topics": [
+        "AI agents",
+        "authorization",
+        "budget enforcement",
+        "credential governance",
+        "policy replay",
+        "tamper-evident audit"
+      ],
+      "provenance": {
+        "discovered_via": "GitHub Capability Scout",
+        "retrieved_at": "2026-10-06T04:00:00Z",
+        "original_publisher": "GitHub repository"
+      },
+      "source_note": "Primary implementation repository, last pushed 2026-10-05. Added as a source/evidence candidate only. Test counts, coverage, atomicity and replay claims are project-reported and have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-MISTRAL-ML4-001",
+      "title": "Introducing Mistral Large 4",
+      "publisher": "Mistral AI",
+      "publication_date": "2026-10-06",
+      "document_type": "official model announcement / technical note",
+      "jurisdiction": "European Union / International",
+      "source_url": "https://mistral.ai/news/mistral-large-4/",
+      "status": "active",
+      "independence_family": "MISTRAL-ML4-OFFICIAL-2026",
+      "topics": [
+        "frontier AI models",
+        "open weights",
+        "multimodal AI",
+        "agentic workflows",
+        "cybersecurity evaluation",
+        "European AI infrastructure",
+        "AI sovereignty"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-07T04:00:00Z",
+        "original_publisher": "Mistral AI"
+      },
+      "source_note": "Primary vendor announcement and self-reported benchmark summary for a public preview. Added as a source/evidence candidate only; performance, safety and infrastructure claims have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-APLD-FINLAND-001",
+      "title": "Applied Digital Secures Up to 1 GW of Potential Power Capacity in Finland, Marking First International Development in the Nordics",
+      "publisher": "Applied Digital Corporation",
+      "publication_date": "2026-10-06",
+      "document_type": "official corporate press release",
+      "jurisdiction": "Finland / United States",
+      "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/162/applied-digital-secures-up-to-1-gw-of-potential-power",
+      "status": "active",
+      "independence_family": "APPLIED-DIGITAL-FINLAND-POWER-2026",
+      "topics": [
+        "AI factories",
+        "data centers",
+        "Finland",
+        "power capacity",
+        "hyperscale compute",
+        "Nordic infrastructure",
+        "grid access"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / AI Factory SCOUT",
+        "retrieved_at": "2026-10-07T04:00:00Z",
+        "original_publisher": "Applied Digital Corporation"
+      },
+      "source_note": "Primary company announcement. The agreement is described as access to potential power capacity and contains forward-looking statements; site, counterparty, grid-right details and regulatory milestones are not disclosed. Added as a source/evidence candidate only, with no promotion to VALO claims."
+    },
+    {
+      "id": "SRC-2026-GITHUB-OAI-AGENTS-4828",
+      "title": "fix(sessions): persist deferred approval history across resumes (#4828)",
+      "publisher": "OpenAI / openai-agents-python",
+      "publication_date": "2026-10-06",
+      "document_type": "open-source implementation commit",
+      "jurisdiction": "International",
+      "source_url": "https://github.com/openai/openai-agents-python/commit/c757a4346214ac8641e68f5cf5880530344d0520",
+      "status": "active",
+      "independence_family": "GITHUB-OPENAI-AGENTS-SESSION-PERSISTENCE-4828",
+      "topics": [
+        "AI agents",
+        "human-in-the-loop approvals",
+        "session persistence",
+        "crash recovery",
+        "tool-call identity",
+        "replay safety",
+        "causal history"
+      ],
+      "provenance": {
+        "discovered_via": "GitHub Capability Scout / nsolland inbox-proxy activity",
+        "retrieved_at": "2026-10-07T04:00:00Z",
+        "original_publisher": "GitHub repository commit"
+      },
+      "source_note": "Primary implementation commit closing issue #4827. Added as a source/evidence candidate only; commit claims and regression coverage are project-reported and have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-MICROSOFT-WINDOWS-HYBRID-001",
+      "title": "Building Windows for hybrid intelligence",
+      "publisher": "Microsoft Windows",
+      "publication_date": "2026-10-07",
+      "document_type": "official platform strategy and technical announcement",
+      "jurisdiction": "International",
+      "source_url": "https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/",
+      "status": "active",
+      "independence_family": "MICROSOFT-WINDOWS-HYBRID-INTELLIGENCE-2026",
+      "topics": [
+        "hybrid AI",
+        "local AI",
+        "cloud AI",
+        "intelligent routing",
+        "Windows",
+        "agentic computing",
+        "AI infrastructure"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-08T04:00:00Z",
+        "original_publisher": "Microsoft Windows"
+      },
+      "source_note": "Primary vendor announcement. Added as a source/evidence candidate only; product, performance and routing claims are vendor-reported and have not been promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-MICROSOFT-MXC-001",
+      "title": "Microsoft Execution Containers: Policy-driven containment for AI agents",
+      "publisher": "Microsoft Windows Developer Blog",
+      "publication_date": "2026-10-07",
+      "document_type": "official technical announcement",
+      "jurisdiction": "International",
+      "source_url": "https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/",
+      "status": "active",
+      "independence_family": "MICROSOFT-MXC-AGENT-CONTAINMENT-2026",
+      "topics": [
+        "AI agents",
+        "execution containment",
+        "policy enforcement",
+        "agent identity",
+        "runtime security",
+        "Microsoft Agent 365",
+        "cross-platform containers"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-08T04:00:00Z",
+        "original_publisher": "Microsoft Windows Developer Blog"
+      },
+      "source_note": "Primary vendor technical announcement stating Microsoft Execution Containers are generally available. Added as a source/evidence candidate only; security and product claims have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-NVE-KRAFT-40",
+      "title": "Kraftsituasjonen veke 40, 2026",
+      "publisher": "Norges vassdrags- og energidirektorat (NVE)",
+      "publication_date": "2026-10-07",
+      "document_type": "weekly official power-market report",
+      "jurisdiction": "Norway / Nordic power market",
+      "source_url": "https://www.nve.no/nytt-fra-nve/rapporter-kraftsituasjonen/kraftsituasjonen-veke-40-2026/",
+      "status": "active",
+      "independence_family": "NVE-KRAFTSITUASJON-W40-2026",
+      "topics": [
+        "Nordic power market",
+        "electricity prices",
+        "hydropower reservoirs",
+        "wind power",
+        "power flows",
+        "Norwegian bidding zones"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / AI Factory SCOUT",
+        "retrieved_at": "2026-10-08T04:00:00Z",
+        "original_publisher": "NVE"
+      },
+      "source_note": "Primary official weekly market and system report. Added as a source/evidence candidate for power-context analysis; no report observation has been promoted to a site-specific compute claim."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2610.07459",
+      "title": "Auditable Claims about AI Agents",
+      "publisher": "arXiv",
+      "publication_date": "2026-10-05",
+      "document_type": "preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2610.07459",
+      "status": "active",
+      "independence_family": "ARXIV-2610.07459",
+      "topics": [
+        "AI agents",
+        "auditable claims",
+        "assurance",
+        "evidence completeness",
+        "authorization binding",
+        "independent records",
+        "AI governance"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-08T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary repository record for a preprint. Added as a source/evidence candidate only; formal arguments and examples have not been independently evaluated or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-GOOGLE-GEMINI-AGENT-001",
+      "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent",
+      "publisher": "Google Cloud",
+      "publication_date": "2026-10-08",
+      "document_type": "official product and architecture announcement",
+      "jurisdiction": "International",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+      "status": "active",
+      "independence_family": "GOOGLE-CLOUD-GEMINI-AGENT-2026",
+      "topics": [
+        "enterprise AI agents",
+        "autonomous work",
+        "event-driven agents",
+        "scheduled tasks",
+        "agent development",
+        "Google Workspace",
+        "Gemini Enterprise"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-09T04:00:00Z",
+        "original_publisher": "Google Cloud"
+      },
+      "source_note": "Primary vendor announcement. Added as a source/evidence candidate only; capabilities and product claims are vendor-reported and have not been promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-GITHUB-GOOGLE-RRSI-001",
+      "title": "RRSI — regularized recursive self-improvement for agent harnesses",
+      "publisher": "Google Research / GitHub",
+      "publication_date": "2026-09-16",
+      "document_type": "open-source research implementation",
+      "jurisdiction": "International",
+      "source_url": "https://github.com/google-research/rrsi",
+      "status": "active",
+      "independence_family": "GITHUB-GOOGLE-RESEARCH-RRSI",
+      "topics": [
+        "agent harnesses",
+        "recursive self-improvement",
+        "search regularization",
+        "out-of-distribution evaluation",
+        "agent evaluation",
+        "frozen models"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / GitHub Capability Scout",
+        "retrieved_at": "2026-10-09T04:00:00Z",
+        "original_publisher": "Google Research GitHub repository"
+      },
+      "source_note": "Primary research implementation repository created 16 September 2026. Added as a source/evidence candidate only; reported behavior and evaluation results have not been independently reproduced or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-GITHUB-MICROSOFT-MXC-001",
+      "title": "Microsoft eXecution Container (MXC)",
+      "publisher": "Microsoft / GitHub",
+      "publication_date": "2026-10-07",
+      "document_type": "open-source security runtime implementation",
+      "jurisdiction": "International",
+      "source_url": "https://github.com/microsoft/mxc",
+      "status": "active",
+      "independence_family": "GITHUB-MICROSOFT-MXC",
+      "topics": [
+        "AI agents",
+        "sandboxing",
+        "untrusted code execution",
+        "policy-driven containment",
+        "process isolation",
+        "microVM",
+        "typed SDKs"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / GitHub Capability Scout",
+        "retrieved_at": "2026-10-09T04:00:00Z",
+        "original_publisher": "Microsoft GitHub repository"
+      },
+      "source_note": "Primary open-source implementation associated with the 7 October 2026 MXC general-availability announcement. Added as a source/evidence candidate only; containment and security claims have not been independently verified or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-ARXIV-AGENT-INCIDENT-REPORTING-001",
+      "title": "Beyond Predictable Paths: Redefining AI Security Incident Reporting for Agents",
+      "publisher": "arXiv",
+      "publication_date": "2026-09-21",
+      "document_type": "research paper",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2609.24515",
+      "status": "active",
+      "independence_family": "ARXIV-2609.24515",
+      "topics": [
+        "AI agents",
+        "security incident reporting",
+        "agent memory",
+        "tool use",
+        "autonomy",
+        "privacy",
+        "accountability"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-10T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary preprint record. Added as a source/evidence candidate only; proposed reporting elements and conclusions have not been independently validated or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-ARXIV-AI-AGENT-SECURITY-001",
+      "title": "Security Considerations for Artificial Intelligence Agents",
+      "publisher": "arXiv",
+      "publication_date": "2026-03-12",
+      "document_type": "research and policy response paper",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2603.12230",
+      "status": "active",
+      "independence_family": "ARXIV-2603.12230",
+      "topics": [
+        "AI agents",
+        "authority boundaries",
+        "delegation",
+        "prompt injection",
+        "confused deputy",
+        "deterministic policy enforcement",
+        "multi-agent security"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-10T04:00:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary preprint record adapted from a NIST/CAISI RFI response. Added as a source/evidence candidate only; recommendations and security claims have not been independently validated or promoted to VALO claims."
+    },
+    {
+      "id": "SRC-2026-EU-FR-DEBT",
+      "title": "EU Commission: France economic forecast",
+      "publisher": "EU-kommisjonen",
+      "document_type": "primary policy, financial or market source",
+      "jurisdiction": "Europe",
+      "source_url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/france/economic-forecast-france_en",
+      "status": "active",
+      "independence_family": "ECON-FR-2026",
+      "topics": [
+        "sovereign debt",
+        "financial stability",
+        "interest rates"
+      ],
+      "source_note": "Referenced by VALO EU-gjeld analysis. Source listing is bibliographic; no independent evidence assessment is asserted.",
+      "publication_date": "2026-05-21"
+    },
+    {
+      "id": "SRC-2026-EU-BE-DEBT",
+      "title": "EU Commission: Belgium economic forecast",
+      "publisher": "EU-kommisjonen",
+      "document_type": "primary policy, financial or market source",
+      "jurisdiction": "Europe",
+      "source_url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/belgium/economic-forecast-belgium_en",
+      "status": "active",
+      "independence_family": "ECON-BE-2026",
+      "topics": [
+        "sovereign debt",
+        "financial stability",
+        "interest rates"
+      ],
+      "source_note": "Referenced by VALO EU-gjeld analysis. Source listing is bibliographic; no independent evidence assessment is asserted.",
+      "publication_date": "2026-05-21"
+    },
+    {
+      "id": "SRC-2026-EU-IT-DEBT",
+      "title": "EU Commission: Italy economic forecast",
+      "publisher": "EU-kommisjonen",
+      "document_type": "primary policy, financial or market source",
+      "jurisdiction": "Europe",
+      "source_url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/italy/economic-forecast-italy_en",
+      "status": "active",
+      "independence_family": "ECON-IT-2026",
+      "topics": [
+        "sovereign debt",
+        "financial stability",
+        "interest rates"
+      ],
+      "source_note": "Referenced by VALO EU-gjeld analysis. Source listing is bibliographic; no independent evidence assessment is asserted.",
+      "publication_date": "2026-05-21"
+    },
+    {
+      "id": "SRC-2026-AFT-BUDGET",
+      "title": "Agence France Trésor: state budget / financing",
+      "publisher": "Agence France Trésor",
+      "document_type": "primary policy, financial or market source",
+      "jurisdiction": "Europe",
+      "source_url": "https://www.aft.gouv.fr/en/state-budget",
+      "status": "active",
+      "independence_family": "AFT-STATE-BUDGET",
+      "topics": [
+        "sovereign debt",
+        "financial stability",
+        "interest rates"
+      ],
+      "source_note": "Referenced by VALO EU-gjeld analysis. Source listing is bibliographic; no independent evidence assessment is asserted."
+    },
+    {
+      "id": "SRC-2026-OAT-BUND",
+      "title": "OAT–Bund historical market data",
+      "publisher": "Idéal Investisseur",
+      "document_type": "primary policy, financial or market source",
+      "jurisdiction": "Europe",
+      "source_url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+      "status": "active",
+      "independence_family": "OAT-BUND-MARKET-DATA",
+      "topics": [
+        "sovereign debt",
+        "financial stability",
+        "interest rates"
+      ],
+      "source_note": "Referenced by VALO EU-gjeld analysis. Source listing is bibliographic; no independent evidence assessment is asserted.",
+      "publication_date": "2026-10-09"
+    },
+    {
+      "id": "SRC-2026-ECB-FSR",
+      "title": "Financial Stability Review, May 2026",
+      "publisher": "European Central Bank",
+      "document_type": "primary policy, financial or market source",
+      "jurisdiction": "Europe",
+      "source_url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202605~50566915a7.en.html",
+      "status": "active",
+      "independence_family": "ECB-FSR-MAY-2026",
+      "topics": [
+        "sovereign debt",
+        "financial stability",
+        "interest rates"
+      ],
+      "source_note": "Referenced by VALO EU-gjeld analysis. Source listing is bibliographic; no independent evidence assessment is asserted.",
+      "publication_date": "2026-05-27"
+    },
+    {
+      "id": "SRC-2022-ECB-TPI",
+      "title": "Transmission Protection Instrument",
+      "publisher": "European Central Bank",
+      "document_type": "primary policy, financial or market source",
+      "jurisdiction": "Europe",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220721~973e6e7273.en.html",
+      "status": "active",
+      "independence_family": "ECB-TPI-2022",
+      "topics": [
+        "sovereign debt",
+        "financial stability",
+        "interest rates"
+      ],
+      "source_note": "Referenced by VALO EU-gjeld analysis. Source listing is bibliographic; no independent evidence assessment is asserted.",
+      "publication_date": "2022-07-21"
+    },
+    {
+      "id": "SRC-2012-ECB-OMT",
+      "title": "Outright Monetary Transactions",
+      "publisher": "European Central Bank",
+      "document_type": "primary policy, financial or market source",
+      "jurisdiction": "Europe",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html",
+      "status": "active",
+      "independence_family": "ECB-OMT-2012",
+      "topics": [
+        "sovereign debt",
+        "financial stability",
+        "interest rates"
+      ],
+      "source_note": "Referenced by VALO EU-gjeld analysis. Source listing is bibliographic; no independent evidence assessment is asserted.",
+      "publication_date": "2012-09-06"
+    },
+    {
+      "id": "SRC-2026-RB-AIVG-001",
+      "title": "The AI Value Gap: Why AI deployment is outpacing value realization – and how organizations can close the gap",
+      "publisher": "Roland Berger",
+      "publication_date": "2026-03-04",
+      "document_type": "industry executive survey / study",
+      "jurisdiction": "Europe, United States and Japan",
+      "source_url": "https://www.rolandberger.com/en/Insights/Publications/Profitless-prosperity-in-AI.html",
+      "publication_pdf_url": "https://mailing.rolandberger.com/hubfs/26-2008_The-AI-value-gap.pdf",
+      "status": "active",
+      "independence_family": "ROLAND-BERGER-AI-VALUE-GAP-2026",
+      "topics": [
+        "AI value realization",
+        "agentic AI",
+        "governance by design",
+        "enterprise operating model",
+        "ROI measurement",
+        "execution",
+        "economic outcomes"
+      ],
+      "source_note": "Roland Berger AI Lab survey of 203 technology-related C-level and C-2 executives in December 2025. Self-reported cross-sectional results; segment associations do not establish causation. Direct VALO/Roland Berger dialogue occurred in September 2026; no endorsement or partnership is implied. Link to publisher; third-party PDF is not republished."
+    },
+    {
+      "id": "SRC-2026-OPENAI-AGENTS-API-001",
+      "title": "Introducing the Agents API",
+      "publisher": "OpenAI",
+      "publication_date": "2026-09-10",
+      "document_type": "official product announcement and customer case evidence",
+      "jurisdiction": "International",
+      "source_url": "https://openai.com/index/introducing-the-agents-api/",
+      "status": "active",
+      "independence_family": "OPENAI-AGENTS-API-2026",
+      "topics": [
+        "AI agents",
+        "production deployment",
+        "long-running workflows",
+        "agent orchestration",
+        "sandboxing",
+        "reliability",
+        "productivity"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-11T04:00:00Z",
+        "original_publisher": "OpenAI"
+      },
+      "source_note": "Primary publisher source describing the Agents API and attributed customer deployment outcomes. Customer metrics are publisher-selected case evidence, not independent validation. Added as a source/evidence candidate only; no VALO claim or inference is created by this registry entry."
+    },
+    {
+      "id": "SRC-2026-BLS-JOLTS-AUG",
+      "title": "Job Openings and Labor Turnover — August 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "publication_date": "2026-09-29",
+      "document_type": "official statistical release",
+      "jurisdiction": "United States",
+      "source_url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+      "status": "active",
+      "independence_family": "US-BLS-JOLTS-2026",
+      "topics": [
+        "labour demand",
+        "job openings",
+        "hires",
+        "separations",
+        "quits",
+        "United States"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "U.S. Bureau of Labor Statistics"
+      },
+      "source_note": "Primary official JOLTS release. Definitions cover job openings on the last business day and hires/separations over the month. Stored as source/evidence only; no AI-causal inference."
+    },
+    {
+      "id": "SRC-2026-BLS-EMPSIT-SEP",
+      "title": "The Employment Situation — September 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "publication_date": "2026-10-02",
+      "document_type": "official statistical release",
+      "jurisdiction": "United States",
+      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "status": "active",
+      "independence_family": "US-BLS-CPS-CES-2026",
+      "topics": [
+        "employment",
+        "unemployment",
+        "hours worked",
+        "earnings",
+        "industry employment",
+        "United States"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "U.S. Bureau of Labor Statistics"
+      },
+      "source_note": "Primary official CPS/CES release. Household and establishment series have distinct populations and methods. Stored as source/evidence only."
+    },
+    {
+      "id": "SRC-2026-EUROSTAT-JVR-Q2",
+      "title": "Euro area job vacancy rate at 2.1% — second quarter 2026",
+      "publisher": "Eurostat",
+      "publication_date": "2026-09-15",
+      "document_type": "official statistical release",
+      "jurisdiction": "European Union / EEA",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-15092026-bp",
+      "status": "active",
+      "independence_family": "EUROSTAT-JVS-Q2-2026",
+      "topics": [
+        "job vacancy rate",
+        "labour demand",
+        "EU",
+        "EEA",
+        "NACE",
+        "country comparison"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "Eurostat"
+      },
+      "source_note": "Primary official release for dataset jvs_q_nace2. Includes explicit coverage restrictions and country comparability notes. Stored as source/evidence only."
+    },
+    {
+      "id": "SRC-2026-SG-MOM-LMR-Q2",
+      "title": "Labour Market Report — Second Quarter 2026",
+      "publisher": "Singapore Ministry of Manpower",
+      "publication_date": "2026-09-21",
+      "document_type": "official labour-market report",
+      "jurisdiction": "Singapore",
+      "source_url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0921-labour-market-report---second-quarter-2026",
+      "status": "active",
+      "independence_family": "SG-MOM-LMR-2026-Q2",
+      "topics": [
+        "employment",
+        "job vacancies",
+        "retrenchment",
+        "entry-level hiring",
+        "re-entry",
+        "Singapore"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "Singapore Ministry of Manpower"
+      },
+      "source_note": "Primary official release. Employment excludes migrant domestic workers; resident means citizens and permanent residents. Stored as source/evidence only."
+    },
+    {
+      "id": "SRC-2026-JP-LFS-AUG",
+      "title": "Labour Force Survey — August 2026 monthly results",
+      "publisher": "Statistics Bureau of Japan",
+      "publication_date": "2026-10-02",
+      "document_type": "official statistical release",
+      "jurisdiction": "Japan",
+      "source_url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/",
+      "status": "active",
+      "independence_family": "JP-STAT-LFS-2026",
+      "topics": [
+        "employment",
+        "unemployment",
+        "labour force",
+        "Japan"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "Statistics Bureau of Japan"
+      },
+      "source_note": "Primary official Japanese-language monthly labour force results. Seasonal adjustment applies to the reported unemployment rate. Stored as source/evidence only."
+    },
+    {
+      "id": "SRC-2026-IN-PLFS-AUG",
+      "title": "Periodic Labour Force Survey Monthly Bulletin — August 2026",
+      "publisher": "India Ministry of Statistics and Programme Implementation",
+      "publication_date": "2026-09-15",
+      "document_type": "official statistical release",
+      "jurisdiction": "India",
+      "source_url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2310427&lang=2&reg=48",
+      "status": "active",
+      "independence_family": "IN-MOSPI-PLFS-2026",
+      "topics": [
+        "labour force participation",
+        "worker population ratio",
+        "unemployment",
+        "rural employment",
+        "India"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "MoSPI / Press Information Bureau"
+      },
+      "source_note": "Primary official PLFS release using Current Weekly Status for age 15+, under the methodology modified from January 2025. Stored as source/evidence only."
+    },
+    {
+      "id": "SRC-2026-ZA-QLFS-Q2",
+      "title": "Quarterly Labour Force Survey — Second Quarter 2026",
+      "publisher": "Statistics South Africa",
+      "publication_date": "2026-08-11",
+      "document_type": "official statistical release",
+      "jurisdiction": "South Africa",
+      "source_url": "https://www.statssa.gov.za/?PPN=P0211&SCH=74512&page_id=1856",
+      "status": "active",
+      "independence_family": "ZA-STATSSA-QLFS-2026-Q2",
+      "topics": [
+        "employment",
+        "unemployment",
+        "labour underutilisation",
+        "discouraged workers",
+        "South Africa"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "Statistics South Africa"
+      },
+      "source_note": "Primary official QLFS findings. Informality definitions were revised, limiting some historical comparisons; stored as source/evidence only."
+    },
+    {
+      "id": "SRC-2026-ARXIV-CODEX-AGENTIC-SHIFT",
+      "title": "The Shift to Agentic AI: Evidence from Codex",
+      "publisher": "arXiv",
+      "publication_date": "2026-06-25",
+      "document_type": "research preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2606.26959",
+      "status": "active",
+      "independence_family": "ARXIV-2606.26959",
+      "topics": [
+        "agentic AI",
+        "workflows",
+        "output",
+        "task complexity",
+        "Codex",
+        "work reorganisation"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED APP evidence search",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary research preprint using product telemetry. Output-token growth is not a workload-share measure and is not sufficient for an APP score. Stored as source/evidence candidate only."
+    },
+    {
+      "id": "SRC-2026-ARXIV-AGENT-KNOWLEDGE-WORK",
+      "title": "How AI Agents Reshape Knowledge Work: Autonomy, Efficiency, and Scope",
+      "publisher": "arXiv",
+      "publication_date": "2026-06-05",
+      "document_type": "research preprint",
+      "jurisdiction": "International",
+      "source_url": "https://arxiv.org/abs/2606.07489",
+      "status": "active",
+      "independence_family": "ARXIV-2606.07489",
+      "topics": [
+        "AI agents",
+        "autonomy",
+        "knowledge work",
+        "completion time",
+        "cost",
+        "workflow scope"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED APP evidence search",
+        "retrieved_at": "2026-10-12T04:20:00Z",
+        "original_publisher": "arXiv"
+      },
+      "source_note": "Primary research preprint using production product data and matched-task comparisons. It measures selected sessions rather than economy-wide workload share; stored as source/evidence candidate only."
+    },
+    {
+      "id": "SRC-2026-MICROSOFT-COPILOT-MANAGED-RUNTIME-001",
+      "title": "Copilot Managed Runtime: enterprise code hosting and governance",
+      "publisher": "Microsoft",
+      "publication_date": "2026-09-25",
+      "document_type": "official product and architecture announcement",
+      "jurisdiction": "International",
+      "source_url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-where-you-want-run-with-confidence-now-microsoft-hosts-and-manages-the-code-created-by-copilot/",
+      "status": "active",
+      "independence_family": "MICROSOFT-COPILOT-MANAGED-RUNTIME-2026",
+      "topics": [
+        "agent runtime",
+        "enterprise identity",
+        "governed data access",
+        "connector policy",
+        "auditing",
+        "deployment lifecycle"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-13T04:20:00Z",
+        "original_publisher": "Microsoft"
+      },
+      "evaluation": {
+        "status": "candidate",
+        "source_quality": "primary vendor source; self-described capabilities",
+        "research_applicability": [
+          "compare host-level governance with consequence-time Handlingsrett",
+          "map declared inventory, policy and audit controls against actual effect-path evidence"
+        ],
+        "testable_followup": "Obtain public SDK/sample and test whether policy, identity and audit claims cover external side effects, fresh authorization, revocation and bypass paths."
+      },
+      "source_note": "Primary vendor architecture source. Product capabilities are vendor claims; no production enforcement or independent effect evidence is inferred."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2610.13167",
+      "title": "Modelling the Nordic power system expansion with PyPSA-Eur: a comparison with the Nordic Grid Development Perspective 2025",
+      "publisher": "arXiv",
+      "publication_date": "2026-10-09",
+      "document_type": "research preprint and open power-system modelling study",
+      "jurisdiction": "Nordic region",
+      "source_url": "https://arxiv.org/abs/2610.13167",
+      "status": "active",
+      "independence_family": "ARXIV-2610.13167",
+      "topics": [
+        "Nordic power system",
+        "grid expansion",
+        "hydrogen demand",
+        "generation capacity",
+        "transmission planning",
+        "compute siting"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / Compute Scout",
+        "retrieved_at": "2026-10-13T04:20:00Z",
+        "original_publisher": "arXiv"
+      },
+      "evaluation": {
+        "status": "candidate",
+        "source_quality": "research preprint; model-dependent and not proof of available site capacity",
+        "research_applicability": [
+          "BARO scenario assumptions for Nordic power scarcity",
+          "stress-test hydrogen-versus-compute demand timing"
+        ],
+        "testable_followup": "Reproduce key PyPSA-Eur assumptions and compare modelled regional surplus with official TSO connection queues; do not translate system capacity into site-specific reusable MW."
+      },
+      "source_note": "Primary preprint record. Useful for scenario design, not evidence of a specific grid right, released load or brownfield compute candidate."
+    },
+    {
+      "id": "SRC-2026-EUDCA-STATE-DC-001",
+      "title": "State of European Data Centres 2026",
+      "publisher": "European Data Centre Association (EUDCA)",
+      "publication_date": "2026-02",
+      "document_type": "industry association market report",
+      "jurisdiction": "Europe",
+      "source_url": "https://www.eudca.org/documents/content/ZlZXb4bRSRefaEVqya2I_Aoea?download=0",
+      "status": "active",
+      "independence_family": "EUDCA-STATE-EUROPEAN-DATA-CENTRES-2026",
+      "topics": [
+        "European data centres",
+        "IT power capacity",
+        "grid constraints",
+        "colocation investment",
+        "regional capacity forecasts",
+        "AI infrastructure"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / Compute Scout",
+        "retrieved_at": "2026-10-14T04:40:00Z",
+        "original_publisher": "European Data Centre Association (EUDCA)"
+      },
+      "evaluation": {
+        "status": "candidate",
+        "source_quality": "primary industry-association report; forecast and member-industry perspective require methodological and independent cross-checks",
+        "research_applicability": [
+          "BARO baseline for European data-centre capacity and power constraints",
+          "compare Nordic scale-investment forecasts with official TSO queues and documented connection rights"
+        ],
+        "testable_followup": "Extract definitions, survey/sample frame and country tables from the report, then reconcile stated installed/pipeline MW with ENTSO-E and national TSO connection data; do not treat forecast MW as secured site power."
+      },
+      "source_note": "Original EUDCA report. Archived as source evidence, not as proof of site-specific grid rights, reusable brownfield load or realised investment."
+    },
+    {
+      "id": "SRC-2026-ENISA-TL-001",
+      "title": "ENISA Threat Landscape 2026",
+      "publisher": "European Union Agency for Cybersecurity (ENISA)",
+      "publication_date": "2026-09-22",
+      "document_type": "EU agency threat landscape report",
+      "jurisdiction": "European Union",
+      "source_url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2026",
+      "status": "active",
+      "independence_family": "ENISA-THREAT-LANDSCAPE-2026",
+      "topics": [
+        "cybersecurity",
+        "digital dependencies",
+        "threat landscape",
+        "resilience",
+        "public administration",
+        "incident evidence"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest",
+        "retrieved_at": "2026-10-15T04:15:00Z",
+        "original_publisher": "European Union Agency for Cybersecurity (ENISA)"
+      },
+      "evaluation": {
+        "status": "candidate",
+        "source_quality": "primary EU agency synthesis based on observed 2025 incidents; aggregate threat evidence, not proof of a specific product control",
+        "research_applicability": [
+          "map dependency-driven attack paths into Gauntlet scenarios",
+          "test whether REHT/Handlingsrett controls fail closed when upstream identity, connector or service dependencies are compromised"
+        ],
+        "testable_followup": "Extract dependency and incident classes, select three effect-path scenarios, and implement adversarial tests for stale authority, compromised connector provenance and unavailable independent observation."
+      },
+      "source_note": "Primary institutional report. Threat observations remain separate from VALO design claims; adoption requires scenario-level testing."
+    },
+    {
+      "id": "SRC-2026-ARXIV-2607.17391",
+      "title": "A Phased Development Framework Enabling Islanded Operation of Sustainable AI Data Centers With Onsite Grid-Following and Grid-Forming Energy Architectures",
+      "publisher": "arXiv",
+      "publication_date": "2026-07-19",
+      "document_type": "research preprint and power-system engineering study",
+      "jurisdiction": "International / United States focus",
+      "source_url": "https://arxiv.org/abs/2607.17391",
+      "status": "active",
+      "independence_family": "ARXIV-2607.17391",
+      "topics": [
+        "AI data centres",
+        "islanded operation",
+        "grid-forming storage",
+        "onsite generation",
+        "interconnection constraints",
+        "phased deployment"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / Compute Scout",
+        "retrieved_at": "2026-10-15T04:15:00Z",
+        "original_publisher": "arXiv"
+      },
+      "evaluation": {
+        "status": "candidate",
+        "source_quality": "research preprint with EMT simulations; engineering scenario evidence, not evidence of a secured site or reusable grid right",
+        "research_applicability": [
+          "BARO architecture comparison for grid-constrained compute",
+          "separate connection rights from behind-the-meter and islanded capacity claims"
+        ],
+        "testable_followup": "Reproduce one EMT scenario and compare its equipment, fuel, storage and reconnection assumptions with a Nordic brownfield site's actual permits, network code and contracted connection conditions."
+      },
+      "source_note": "Primary preprint record. Do not convert simulated islandable capacity into verified MW, PPV/BOV value or legal reuse rights."
+    },
+    {
+      "id": "SRC-2026-KPMG-US-CEO-OUTLOOK-001",
+      "title": "KPMG US 2026 CEO Outlook",
+      "publisher": "KPMG LLP (US)",
+      "publication_date": "2026-10-15",
+      "document_type": "primary executive survey and official research release",
+      "jurisdiction": "United States",
+      "source_url": "https://kpmg.com/us/en/media/news/kpmg-us-ceo-outlook-2026.html",
+      "status": "active",
+      "independence_family": "KPMG-US-CEO-OUTLOOK-2026",
+      "topics": [
+        "AI production penetration",
+        "agentic AI",
+        "business transformation",
+        "capital investment",
+        "workforce",
+        "ROI expectations",
+        "cybersecurity"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / PRE-NEED AI-omstilling",
+        "retrieved_at": "2026-10-16T04:10:00Z",
+        "original_publisher": "KPMG LLP (US)"
+      },
+      "evaluation": {
+        "status": "candidate",
+        "source_quality": "primary KPMG survey release; self-reported CEO perceptions from 400 US respondents within a global sample above 1,300; no workload/output-share measurement",
+        "research_applicability": [
+          "track the gap between reported agent benefits and operating-model transformation",
+          "test whether investment intent and perceived efficiency later materialise in workflow redesign, output per FTE and hiring mix"
+        ],
+        "testable_followup": "Obtain the questionnaire, weighting and industry/firm-size cuts; seek function-level workload/output shares and link comparable respondent cohorts to workflow redesign, output-per-FTE and junior/replacement hiring. Until V is observed, APP = UNKNOWN."
+      },
+      "source_note": "Official primary survey release. CEO reports of significant or moderate improvement, investment priority and expected ROI are not verified production effects. No APP score, M5/M6 claim or causal labour-market inference is created."
+    },
+    {
+      "id": "SRC-2026-ANTHROPIC-EMPLOYMENT-001",
+      "title": "How employment is changing at Anthropic",
+      "publisher": "Anthropic Institute",
+      "publication_date": "2026-10-16",
+      "document_type": "primary firm-level technical report using internal telemetry, employment records, surveys and interviews",
+      "jurisdiction": "United States / firm-level",
+      "source_url": "https://www.anthropic.com/research/how-employment-is-changing-at-anthropic",
+      "status": "active",
+      "independence_family": "ANTHROPIC-EMPLOYMENT-2026",
+      "topics": [
+        "AI production penetration",
+        "workflow redesign",
+        "junior hiring",
+        "output per employee",
+        "agent runtime",
+        "internal mobility",
+        "AI labour demand"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / PRE-NEED AI-omstilling",
+        "retrieved_at": "2026-10-17T04:05:00Z",
+        "original_publisher": "Anthropic Institute"
+      },
+      "evaluation": {
+        "status": "candidate",
+        "source_quality": "primary firm data and disclosed methods; self-published vendor case with non-random adoption, firm-specific selection and limited external validity",
+        "research_applicability": [
+          "test APP to workflow-redesign to output-per-FTE to hiring-mix chain",
+          "calibrate the distinction between agent runtime, workload share and realised value"
+        ],
+        "testable_followup": "Obtain function-level denominators for work units and output, independent audit, matched control firms and explicit B/D/V/U measures. Until representative workload/output share V and all dimensions are evidenced, APP = UNKNOWN."
+      },
+      "source_note": "Agent runtime and code volume are not workload share or business value. The approximately 20% task replacement figure is one sales interview, not a representative V estimate."
+    },
+    {
+      "id": "SRC-2026-FASTMARKETS-NORDIC-FOREST-DC-001",
+      "title": "Nordic forest owners explore data center opportunities amid European grid constraints",
+      "publisher": "Fastmarkets",
+      "publication_date": "2026-10-15",
+      "document_type": "trade press and secondary industry reporting",
+      "jurisdiction": "Nordic region / Sweden",
+      "source_url": "https://www.fastmarkets.com/insights/nordic-forest-owners-explore-data-center-opportunities-amid-european-grid-constraints/",
+      "status": "active",
+      "independence_family": "FASTMARKETS-SCA-HOLMEN-NORDIC-DC-2026",
+      "topics": [
+        "data centres",
+        "SCA",
+        "Holmen",
+        "Nysäter",
+        "industrial land",
+        "grid capacity",
+        "compute infrastructure"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / Compute Scout",
+        "retrieved_at": "2026-10-17T04:05:00Z",
+        "original_publisher": "Fastmarkets"
+      },
+      "evaluation": {
+        "status": "candidate",
+        "source_quality": "secondary trade reporting useful for discovery; does not independently establish a grid connection right, transferable capacity or final investment decision",
+        "research_applicability": [
+          "discover Nordic land-and-power compute candidates",
+          "separate physical generation proximity from contracted and legally reusable grid position"
+        ],
+        "testable_followup": "Verify the municipal industrial-zoning application, DSO or Svenska kraftnät connection agreement, land and permit status, buyer/operator, PPA and any transferable or reusable connection rights."
+      },
+      "source_note": "Discovery evidence only. A stated 200–500 MW opportunity and nearby wind generation are not verified usable load, connection rights or legal reuse rights."
+    },
+    {
+      "id": "SRC-2026-HKMA-ART-001",
+      "title": "HKMA announces \"ART\" Framework to promote responsible AI adoption",
+      "publisher": "Hong Kong Monetary Authority / Government of the Hong Kong SAR",
+      "publication_date": "2026-10-15",
+      "document_type": "official supervisory framework announcement and regulatory guidance release",
+      "jurisdiction": "Hong Kong",
+      "source_url": "https://www.info.gov.hk/gia/general/202610/15/P2026101500186.htm",
+      "status": "active",
+      "independence_family": "HKMA-ART-AI-GOVERNANCE-2026",
+      "topics": [
+        "agentic AI governance",
+        "accountability",
+        "resilience",
+        "trust",
+        "material-agent registry",
+        "intervention mechanisms",
+        "financial services"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / APP evidence scan",
+        "retrieved_at": "2026-10-18T04:15:00Z",
+        "original_publisher": "Hong Kong Monetary Authority"
+      },
+      "source_note": "Primary regulatory source and source/evidence candidate. The reported share refers to sandbox use cases exploring agentic AI, not production workload share or validated outcomes; APP remains UNKNOWN without V evidence.",
+      "research_applicability": [
+        "Handlingsrett: intent, authority, intervention and revocation controls",
+        "APP: distinguishes governance activity from production penetration"
+      ],
+      "follow_up": [
+        "Retrieve the full supervisory guidance when published",
+        "Verify material-agent registry triggers and intervention/revocation requirements",
+        "Seek independent production-workload and outcome evidence"
+      ]
+    },
+    {
+      "id": "SRC-2026-NORDZUCKER-NAKSKOV-001",
+      "title": "Nordzucker intends to cease sugar production in Nakskov",
+      "publisher": "Nordzucker AG",
+      "publication_date": "2026-08-25",
+      "document_type": "official company closure announcement",
+      "jurisdiction": "Denmark",
+      "source_url": "https://www.nordzucker.com/en/news/nordzucker-intends-to-cease-sugar-production-in-nakskov",
+      "status": "active",
+      "independence_family": "NORDZUCKER-NAKSKOV-CLOSURE-2026",
+      "topics": [
+        "industrial closure",
+        "sugar production",
+        "Denmark",
+        "brownfield infrastructure",
+        "employment",
+        "packaging operations"
+      ],
+      "provenance": {
+        "discovered_via": "Document Central daily source harvest / Nordic brownfield compute scan",
+        "retrieved_at": "2026-10-18T04:15:00Z",
+        "original_publisher": "Nordzucker AG"
+      },
+      "source_note": "Primary company announcement confirming intended production cessation after the 2026/27 campaign and continued packaging services. It does not quantify electricity demand, grid rights or final brownfield availability.",
+      "compute_gate": {
+        "classification": "DROP",
+        "reason": "No evidence of at least 20 MW released load or documented reusable power position; legal and contractual reuse rights remain UNKNOWN."
+      },
+      "follow_up": [
+        "Verify official grid connection and historic peak load",
+        "Verify site ownership, permits and municipal plans",
+        "Confirm closure completion and retained packaging loads",
+        "Verify legal and contractual reuse rights"
+      ]
+    },
+    {
+      "id": "SRC-2026-OECD-LMS-OCT-001",
+      "title": "OECD employment and labour force participation rates at record highs in Q2 2026; unemployment rate remains near record low in August",
+      "publisher": "OECD",
+      "publication_date": "2026-10-15",
+      "document_type": "official statistical release",
+      "jurisdiction": "OECD / international",
+      "source_url": "https://www.oecd.org/en/data/insights/statistical-releases/2026/10/labour-market-situation-updated-october-2026.html",
+      "status": "active",
+      "independence_family": "OECD-LABOUR-MARKET-SITUATION-OCT-2026",
+      "topics": [
+        "employment rate",
+        "labour force participation",
+        "unemployment",
+        "youth unemployment",
+        "country comparison",
+        "labour demand context",
+        "APP moderators"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-19T04:20:00Z",
+        "original_publisher": "OECD"
+      },
+      "methodology": {
+        "frequency_and_period": "Q2 2026 employment and participation; August 2026 unemployment",
+        "adjustment": "seasonally adjusted where published by OECD",
+        "method_version": "OECD Labour Market Situation, October 2026 release"
+      },
+      "source_note": "Primary harmonised aggregate labour-market statistics. They do not identify AI causality or production workload share; APP remains UNKNOWN."
+    },
+    {
+      "id": "SRC-2026-ILO-GET-YOUTH-001",
+      "title": "Global Employment Trends for Youth 2026: Back to the future",
+      "publisher": "International Labour Organization",
+      "publication_date": "2026-08-11",
+      "document_type": "ILO global labour-market report and dataset",
+      "jurisdiction": "Global",
+      "source_url": "https://www.ilo.org/publications/major-publications/global-employment-trends-youth-2026-back-future",
+      "status": "active",
+      "independence_family": "ILO-GET-YOUTH-2026",
+      "topics": [
+        "youth employment",
+        "youth unemployment",
+        "regional labour markets",
+        "job quality",
+        "global labour data",
+        "labour demand"
+      ],
+      "provenance": {
+        "discovered_via": "PRE-NEED Global AI Labour Demand Observatory",
+        "retrieved_at": "2026-10-19T04:20:00Z",
+        "original_publisher": "International Labour Organization"
+      },
+      "source_note": "Primary multilateral labour-market report and evidence candidate. Country and regional definitions must be retained; it is not APP evidence unless production workload share is documented separately."
     }
   ],
   "evidence": [
@@ -117,6 +1607,33 @@
       "evidence_type": "research conclusion",
       "strength": "strong",
       "status": "supported"
+    },
+    {
+      "id": "EVD-2026-RB-AIVG-001",
+      "source_id": "SRC-2026-RB-AIVG-001",
+      "locator": "Pages 9-10 and 30, methodology and performance archetypes",
+      "proposition": "Roland Berger classified 203 surveyed organizations into Industrializers (10%), Stalled (39%), Observers (49%) and Specialists (2%) based on their reported AI strategy and execution.",
+      "evidence_type": "self-reported executive survey segmentation",
+      "strength": "moderate",
+      "status": "supported"
+    },
+    {
+      "id": "EVD-2026-RB-AIVG-002",
+      "source_id": "SRC-2026-RB-AIVG-001",
+      "locator": "Pages 16-17 and 20, figures I and K",
+      "proposition": "The study reports continuous ROI modeling as standard or frequent practice for 57% of Industrializers versus 29% of Stalled firms and 15% of Observers; governance and monitoring are described as significant or critical barriers by 19% of Industrializers versus 56% of Stalled firms.",
+      "evidence_type": "self-reported survey association",
+      "strength": "moderate",
+      "status": "supported"
+    },
+    {
+      "id": "EVD-2026-RB-AIVG-003",
+      "source_id": "SRC-2026-RB-AIVG-001",
+      "locator": "Pages 13-14 and 22-23, figures G and L",
+      "proposition": "Industrializers are reported as more likely to meet financial breakeven targets on schedule, and the study recommends embedded platform-level governance, deep business integration, federated standards and continuous post-deployment operations.",
+      "evidence_type": "survey findings and consultancy recommendations",
+      "strength": "moderate",
+      "status": "supported"
     }
   ],
   "claims": [
@@ -124,7 +1641,10 @@
       "id": "CLM-0001",
       "text": "Human presence in an AI workflow is not, by itself, evidence of effective human control.",
       "status": "supported",
-      "supporting_evidence": ["EVD-2026-JCHR-001", "EVD-2026-JCHR-002"],
+      "supporting_evidence": [
+        "EVD-2026-JCHR-001",
+        "EVD-2026-JCHR-002"
+      ],
       "contradicting_evidence": [],
       "independent_support_count": 1
     },
@@ -132,7 +1652,10 @@
       "id": "CLM-0002",
       "text": "For high-risk AI, deployment approval and the legitimacy of later operation are distinct questions.",
       "status": "bounded",
-      "supporting_evidence": ["EVD-2026-JCHR-003", "EVD-2026-JCHR-004"],
+      "supporting_evidence": [
+        "EVD-2026-JCHR-003",
+        "EVD-2026-JCHR-004"
+      ],
       "contradicting_evidence": [],
       "independent_support_count": 1
     },
@@ -140,7 +1663,9 @@
       "id": "CLM-0003",
       "text": "Effective challenge and remedy require case-relevant information about AI use, not only a general description of a system.",
       "status": "bounded",
-      "supporting_evidence": ["EVD-2026-JCHR-005"],
+      "supporting_evidence": [
+        "EVD-2026-JCHR-005"
+      ],
       "contradicting_evidence": [],
       "independent_support_count": 1
     },
@@ -148,7 +1673,11 @@
       "id": "CLM-0004",
       "text": "A system designed to absorb a primary risk can create a materially different downstream risk through what it does with resources after the primary control point.",
       "status": "bounded",
-      "supporting_evidence": ["EVD-2026-IMF-001", "EVD-2026-IMF-002", "EVD-2026-IMF-005"],
+      "supporting_evidence": [
+        "EVD-2026-IMF-001",
+        "EVD-2026-IMF-002",
+        "EVD-2026-IMF-005"
+      ],
       "contradicting_evidence": [],
       "independent_support_count": 1
     },
@@ -156,7 +1685,10 @@
       "id": "CLM-0005",
       "text": "Nominal collateralization is not sufficient evidence of protected economic effect when haircut calibration, counterparty failure and collateral-value changes can create residual loss.",
       "status": "supported",
-      "supporting_evidence": ["EVD-2026-IMF-003", "EVD-2026-IMF-004"],
+      "supporting_evidence": [
+        "EVD-2026-IMF-003",
+        "EVD-2026-IMF-004"
+      ],
       "contradicting_evidence": [],
       "independent_support_count": 1
     },
@@ -164,7 +1696,23 @@
       "id": "CLM-0006",
       "text": "Risk mitigation can redistribute risk into liquidity, counterparty, concentration or recovery channels rather than eliminate it.",
       "status": "bounded",
-      "supporting_evidence": ["EVD-2026-IMF-001", "EVD-2026-IMF-002", "EVD-2026-IMF-005"],
+      "supporting_evidence": [
+        "EVD-2026-IMF-001",
+        "EVD-2026-IMF-002",
+        "EVD-2026-IMF-005"
+      ],
+      "contradicting_evidence": [],
+      "independent_support_count": 1
+    },
+    {
+      "id": "CLM-2026-RB-AIVG-001",
+      "text": "In this survey, successful AI industrialization was associated with continuous value measurement and embedded governance rather than deployment speed alone.",
+      "status": "bounded",
+      "supporting_evidence": [
+        "EVD-2026-RB-AIVG-001",
+        "EVD-2026-RB-AIVG-002",
+        "EVD-2026-RB-AIVG-003"
+      ],
       "contradicting_evidence": [],
       "independent_support_count": 1
     }
@@ -175,16 +1723,70 @@
       "classification": "VALO inference",
       "status": "bounded",
       "text": "Governance should distinguish representation of control from evidence of control. Policies, approval states and human-in-the-loop labels describe intended governance but do not by themselves prove that a concrete consequential action was legitimate and effectively controllable when it occurred.",
-      "basis_claims": ["CLM-0001", "CLM-0002", "CLM-0003"],
-      "basis_evidence": ["EVD-2026-JCHR-001", "EVD-2026-JCHR-002", "EVD-2026-JCHR-003", "EVD-2026-JCHR-004", "EVD-2026-JCHR-005"]
+      "basis_claims": [
+        "CLM-0001",
+        "CLM-0002",
+        "CLM-0003"
+      ],
+      "basis_evidence": [
+        "EVD-2026-JCHR-001",
+        "EVD-2026-JCHR-002",
+        "EVD-2026-JCHR-003",
+        "EVD-2026-JCHR-004",
+        "EVD-2026-JCHR-005"
+      ]
     },
     {
       "id": "ANL-0002",
       "classification": "VALO inference",
       "status": "bounded",
       "text": "The IMF CCP case supports a general resource-lifecycle analysis pattern: verify not only the boundary where a resource is accepted or protected, but also subsequent transformation, reuse, new exposure, realized consequence and downstream loss allocation. A safe-node or protected-resource representation is not equivalent to evidence of safe realized behavior.",
-      "basis_claims": ["CLM-0004", "CLM-0005", "CLM-0006"],
-      "basis_evidence": ["EVD-2026-IMF-001", "EVD-2026-IMF-002", "EVD-2026-IMF-003", "EVD-2026-IMF-004", "EVD-2026-IMF-005"]
+      "basis_claims": [
+        "CLM-0004",
+        "CLM-0005",
+        "CLM-0006"
+      ],
+      "basis_evidence": [
+        "EVD-2026-IMF-001",
+        "EVD-2026-IMF-002",
+        "EVD-2026-IMF-003",
+        "EVD-2026-IMF-004",
+        "EVD-2026-IMF-005"
+      ]
+    },
+    {
+      "id": "ANL-0003",
+      "title": "EU-gjeld: Sovereign debt contagion across France, Belgium and Italy",
+      "classification": "VALO inference",
+      "status": "bounded",
+      "text": "Scenario analysis dated 10 October 2026 (market cut-off 9 October): French sovereign repricing may spread to Belgium and Italy via sovereign-bond portfolios, leveraged funds, bank funding, collateral and policy expectations. Neither a euro-area sovereign debt crisis nor a causal transmission is claimed to have occurred. Operational watch signals require cross-market confirmation; scenarios and thresholds are not calibrated forecasts.",
+      "basis_claims": [],
+      "basis_evidence": [],
+      "source_references": [
+        "SRC-2026-EU-FR-DEBT",
+        "SRC-2026-EU-BE-DEBT",
+        "SRC-2026-EU-IT-DEBT",
+        "SRC-2026-AFT-BUDGET",
+        "SRC-2026-OAT-BUND",
+        "SRC-2026-ECB-FSR",
+        "SRC-2022-ECB-TPI",
+        "SRC-2012-ECB-OMT"
+      ],
+      "method_note": "The web report distinguishes EU forecasts, later national budget targets, observed OAT–Bund market spreads, hypothetical scenarios and counter-evidence; bibliography pointers are not promoted to verified evidence records."
+    },
+    {
+      "id": "ANL-2026-RB-AIVG-001",
+      "classification": "VALO inference",
+      "status": "bounded",
+      "text": "VALO should connect authorization (HEIMEL/REHT), executed-effects evidence and resource usage to externally measurable business outcomes and continuous ROI. EXUP processing-time savings are not equivalent to realized financial benefit. This operational hypothesis requires production evidence and controlled comparisons; Roland Berger survey associations do not prove VALO's product effect.",
+      "basis_claims": [
+        "CLM-2026-RB-AIVG-001"
+      ],
+      "basis_evidence": [
+        "EVD-2026-RB-AIVG-001",
+        "EVD-2026-RB-AIVG-002",
+        "EVD-2026-RB-AIVG-003"
+      ]
     }
   ],
   "artifacts": [
@@ -193,8 +1795,14 @@
       "title": "Document Central public provenance record: UK JCHR Human Rights and AI",
       "artifact_type": "public evidence graph",
       "path_or_url": "/library/document-central/",
-      "depends_on_claims": ["CLM-0001", "CLM-0002", "CLM-0003"],
-      "depends_on_analysis": ["ANL-0001"],
+      "depends_on_claims": [
+        "CLM-0001",
+        "CLM-0002",
+        "CLM-0003"
+      ],
+      "depends_on_analysis": [
+        "ANL-0001"
+      ],
       "status": "active"
     },
     {
@@ -202,8 +1810,40 @@
       "title": "Document Central public provenance record: IMF WP/26/212 Beyond Clearing",
       "artifact_type": "public evidence graph",
       "path_or_url": "/library/document-central/",
-      "depends_on_claims": ["CLM-0004", "CLM-0005", "CLM-0006"],
-      "depends_on_analysis": ["ANL-0002"],
+      "depends_on_claims": [
+        "CLM-0004",
+        "CLM-0005",
+        "CLM-0006"
+      ],
+      "depends_on_analysis": [
+        "ANL-0002"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ART-0003",
+      "title": "EU-gjeld – europeisk statsgjeld og smittefare",
+      "artifact_type": "public risk analysis",
+      "path_or_url": "/reports/eu-gjeld/",
+      "depends_on_claims": [],
+      "depends_on_analysis": [
+        "ANL-0003"
+      ],
+      "status": "active",
+      "publication_date": "2026-10-10",
+      "language": "no"
+    },
+    {
+      "id": "ART-2026-RB-AIVG-001",
+      "title": "Document Central source and VALO analysis: Roland Berger AI Value Gap",
+      "artifact_type": "public evidence graph",
+      "path_or_url": "/library/document-central/",
+      "depends_on_claims": [
+        "CLM-2026-RB-AIVG-001"
+      ],
+      "depends_on_analysis": [
+        "ANL-2026-RB-AIVG-001"
+      ],
       "status": "active"
     }
   ]
